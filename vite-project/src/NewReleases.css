@@ -1,0 +1,47 @@
+.new-releases {
+  background-color: white;
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.releases-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 15px;
+}
+
+.release-card {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.release-image {
+  width: 60px;
+  height: 60px;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.release-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.release-info {
+  flex: 1;
+}
+
+.release-title {
+  font-size: 0.95rem;
+  margin: 0 0 5px 0;
+  color: #1f2937;
+}
+
+.release-artist {
+  font-size: 0.85rem;
+  color: #6b7280;
+  margin: 0;
+}
